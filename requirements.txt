@@ -1,0 +1,11 @@
+kaldi_native_fbank
+onnxruntime
+numpy
+librosa
+pydub
+modelscope
+pyyaml
+jieba
+sentencepiece
+flask
+modelscope

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-1b80fdf2-c37a-453f-838f-86b77684bc78" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 7.5 26.5">
+  <defs>
+    <style>
+      .uuid-0567975f-8469-46b3-8bc9-560b4a0a2b8f {
+        fill: #000;
+        fill-rule: evenodd;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="uuid-0dc0e81b-b796-4c35-b304-086444b7ec8f" data-name="4A5">
+    <path class="uuid-0567975f-8469-46b3-8bc9-560b4a0a2b8f" d="M7.5,9.5v-3.5l-2,.5V0h-.5v6.5l-3,1V1h-.5v6.5L0,8v3.5l1.5-.5v6.5L0,18v3.5l1.5-.5v5.5h.5v-6l3-1v6h.5v-6l2-.5v-3l-2,.5v-6.5l2-.5ZM5,16.5l-3,1v-6.5l3-1v6.5Z"/>
+  </g>
+</svg>

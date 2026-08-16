@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-b6ca3aa3-d545-4229-8f01-f99cee614cbe" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6 26.5">
+  <defs>
+    <style>
+      .uuid-3226fcfe-ea10-4eb1-ab72-5aea7e200b8c {
+        fill: #000;
+        fill-rule: evenodd;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="uuid-2e2befa5-f790-42bc-99d5-1c0775996762" data-name="6">
+    <g id="uuid-5f4d19ec-3191-478e-b28f-58a599c385d3" data-name="uuid-5d8d6b6d-e94e-4e57-944e-0913a01cfe69">
+      <path class="uuid-3226fcfe-ea10-4eb1-ab72-5aea7e200b8c" d="M.5,7V0h-.5v20l5.5-.5v7h.5V6.5l-5.5.5ZM5.5,16.5l-5,.5v-7l5-.5v7Z"/>
+    </g>
+  </g>
+</svg>
