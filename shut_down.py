@@ -8,7 +8,7 @@ import requests
 
 # Server configuration constants
 SERVER_HOST = "127.0.0.1"
-SERVER_PORT = 5000
+SERVER_PORT = 8029
 REQUEST_TIMEOUT = 5.0
 
 
