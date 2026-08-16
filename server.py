@@ -52,7 +52,7 @@ PARA_OFFICIAL_TOKENS_SOURCE = (
     "iic/speech_paraformer_asr_nat-zh-cn-16k-common-vocab8358-tensorflow1"
 )
 PARA_COMMUNITY_ZH_EN_MODEL = (
-    "manyeyes/paraformer-large-zh-en-int8-onnx-offline"
+    "manyeyes/paraformer-large-zh-en-timestamp-int8-onnx-offline"
 )
 
 SPECIAL_RENAME_MODELS = {PUNCT_LIGHT_MODEL, PARA_COMMUNITY_ZH_EN_MODEL}
